@@ -1,5 +1,7 @@
 # Object-Oriented Programming (OOP) with C++ — Complete Notes
 
+![OOP Figure 33](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_33.png)
+
 Introduction to OOP in C++
 
 Object-Oriented Programming (OOP) is a programming paradigm in which programs are
@@ -18,9 +20,11 @@ Inheritance and Polymorphism.
 
 Advantages of OOP
 
-•
+![OOP Figure 79](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_79.png)
 
 Reusability: existing classes can be reused through inheritance.
+
+•
 
 Data security: data hiding protects members from unwanted access.
 
@@ -30,15 +34,13 @@ Easy maintenance: code is organised into independent classes.
 
 •
 
-•
-
 Real-world modelling: classes map naturally to real entities.
+
+•
 
 Scalability: new features can be added with little change to existing code.
 
 •
-
-
 
 ![OOP Figure 1](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_01.png)
 
@@ -103,8 +105,6 @@ Scalability: new features can be added with little change to existing code.
 ![OOP Figure 31](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_31.png)
 
 ![OOP Figure 32](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_32.png)
-
-![OOP Figure 33](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_33.png)
 
 ![OOP Figure 34](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_34.png)
 
@@ -196,8 +196,6 @@ Scalability: new features can be added with little change to existing code.
 
 ![OOP Figure 78](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_78.png)
 
-![OOP Figure 79](https://raw.githubusercontent.com/BAKINARENDAR/TechUpdates-Core-Notes/main/OOP/images/oop_fig_79.png)
-
 Difference between POP and OOP
 
 Class and Object
@@ -218,8 +216,6 @@ occupies memory when it is created. It has its own copy of the data members defi
 
 the class and can call the member functions of that class.
 
-
-
 Example: We created a Teacher class with the attributes name, dept, salary and subject,
 
 and a member function changeDept(). From this single class we created two objects, t1
@@ -229,8 +225,6 @@ and t2, each storing its own data. Calling t1.changeDept("CSE") changes only t1'
 department. This shows how one class can be reused to create many objects without
 
 rewriting the same variables and functions.
-
-
 
 Class vs Structure
 
@@ -250,10 +244,6 @@ Access specifiers help implement data hiding, improve security, and support
 
 encapsulation and inheritance.
 
-
-
-
-
 Example: The class Student uses all three access specifiers. marks is private, so it cannot
 
 be accessed outside the class. rollNo is protected, so it can be accessed inside the class
@@ -263,8 +253,6 @@ and in derived classes, but not through an object outside the class. setData() a
 display() are public, so they can be called using the object s. Inside setData() the
 
 private and protected members are assigned values, and display() prints them.
-
-
 
 Four Pillars of OOP
 
@@ -283,8 +271,6 @@ maintain. Encapsulation is how C++ implements data hiding.
 Example: The BankAccount class declares balance as private, so it cannot be accessed
 
 directly. The public functions setBalance() and getBalance() store and retrieve the
-
-
 
 balance safely, and setBalance() also rejects negative amounts. Data and functions are
 
@@ -310,8 +296,6 @@ the user. The user simply calls startCar() without knowing how the engine starts
 
 internally.
 
-
-
 3. Inheritance
 
 Inheritance is the process by which one class acquires the properties (data members) and
@@ -332,15 +316,11 @@ the derived class.
 
 Modes of Inheritance
 
-
-
 Types of Inheritance
 
 C++ supports five types of inheritance: Single, Multiple, Multilevel, Hierarchical and
 
 Hybrid.
-
-
 
 Single Inheritance
 
@@ -358,8 +338,6 @@ In multiple inheritance, one derived class inherits from more than one base clas
 
 can access the members of all of them.
 
-
-
 Example: The Child class inherits from both Father and Mother, so it can access both
 
 house() and jewellery().
@@ -370,8 +348,6 @@ In multilevel inheritance, a class inherits from another derived class, creating
 
 where each derived class becomes the base class for the next.
 
-
-
 Example: Father inherits from GrandFather, and Son inherits from Father. Therefore a
 
 Son object can call land(), car() and bike().
@@ -379,8 +355,6 @@ Son object can call land(), car() and bike().
 Hierarchical Inheritance
 
 In hierarchical inheritance, multiple derived classes inherit from the same base class.
-
-
 
 Example: Dog and Cat both inherit eat() from Animal, and each adds its own function.
 
@@ -392,13 +366,9 @@ hierarchical and multiple. Hybrid inheritance can lead to the Diamond Problem, w
 
 is solved using virtual inheritance.
 
-
-
 Example: Classes B and C inherit from A (hierarchical), and D inherits from both B and
 
 C (multiple). Together this is hybrid inheritance. Because D contains two copies of A,
-
-
 
 calling obj.showA() directly is ambiguous and will not compile, so we call it through a
 
@@ -421,8 +391,6 @@ from both B and C. Since both B and C contain a copy of A, a D object has two co
 A's members, and obj.display() is ambiguous. We must specify the path explicitly using
 
 obj.B::display() or obj.C::display().
-
-
 
 Virtual Base Class (Solution to the Diamond Problem)
 
@@ -454,8 +422,6 @@ called Static Polymorphism or Early Binding, and is achieved using function
 
 overloading and operator overloading.
 
-
-
 Example: The Calculator class has two functions named add() with different parameter
 
 lists. For add(10, 20) the compiler selects the two-parameter version, and for add(10, 20,
@@ -470,15 +436,11 @@ Dynamic Polymorphism or Late Binding, and is achieved using function overriding
 
 with virtual functions, called through a base class pointer or reference.
 
-
-
 Example: Animal has a virtual function sound(), which Dog overrides. Although the
 
 pointer a is of type Animal*, it points to a Dog object, so Dog's sound() is called at
 
 runtime.
-
-
 
 Function Overloading
 
@@ -489,8 +451,6 @@ functions have the same name but different parameters. They must differ in the n
 type or order of parameters. A different return type alone is not enough to overload a
 
 function.
-
-
 
 Example: The Calculator class has three add() functions: two int parameters, three int
 
@@ -512,13 +472,9 @@ keyword (C++11) asks the compiler to check that a function really overrides a ba
 
 function.
 
-
-
 Example: Dog overrides Animal::sound(). When a->sound() is called, Dog's version runs
 
 instead of Animal's.
-
-
 
 Function Overloading vs Function Overriding
 
@@ -534,8 +490,6 @@ polymorphism (dynamic binding). Internally the compiler uses a virtual table (vt
 
 find the correct function.
 
-
-
 Example: Dog and Cat both override the virtual function sound(). Two Animal* pointers
 
 point to a Dog and a Cat, and each call runs the correct version at runtime.
@@ -545,8 +499,6 @@ Pure Virtual Function
 A pure virtual function is a virtual function with no implementation in the base class,
 
 declared by writing = 0. A class containing at least one pure virtual function becomes an
-
-
 
 abstract class, and objects of it cannot be created. A derived class must implement the
 
@@ -564,13 +516,9 @@ base class to provide a common interface for derived classes. Objects of an abst
 
 cannot be created, but pointers and references to it can.
 
-
-
 Example: Shape is abstract because of the pure virtual function area(). Rectangle
 
 inherits from Shape and implements area(), so a Rectangle of 10 x 5 prints an area of 50.
-
-
 
 Constructors and Destructors
 
@@ -598,11 +546,9 @@ Parameterized constructor: takes one or more parameters.
 
 •
 
-
+Copy constructor: creates an object as a copy of another object.
 
 •
-
-Copy constructor: creates an object as a copy of another object.
 
 Default Constructor
 
@@ -616,8 +562,6 @@ A parameterized constructor accepts one or more parameters, so each object can b
 
 initialised with different values at creation time.
 
-
-
 Copy Constructor
 
 A copy constructor creates a new object by copying an existing object of the same class.
@@ -627,8 +571,6 @@ It takes a reference to that object, usually const ClassName &obj. The parameter
 reference; passing by value would call the copy constructor again endlessly. It is called
 
 when an object is initialised from another object, passed by value, or returned by value.
-
-
 
 Example: s1 is created with "Narendar" and 20. Student s2 = s1; calls the copy
 
@@ -640,13 +582,9 @@ Constructor overloading means a class has multiple constructors with different
 
 parameter lists. The compiler chooses which one to call based on the arguments passed.
 
-
-
 Example: s1 uses the no-argument constructor, s2 the one that takes only a name, and
 
 s3 the one that takes a name and an age.
-
-
 
 Destructor
 
@@ -674,10 +612,6 @@ runs, which can leak resources (undefined behaviour). Rule: any class with virtu
 
 functions should have a virtual destructor.
 
-
-
-
-
 Other Important Concepts
 
 this Pointer
@@ -693,8 +627,6 @@ members from parameters with the same name, to return the current object ( retur
 Example: The constructor parameters have the same names as the data members. this-
 
 >name refers to the object's data member, while name alone refers to the parameter.
-
-
 
 Static Data Member
 
@@ -716,8 +648,6 @@ using the class name, such as Student::displayCount(), without an object. It can
 
 only static members because it has no this pointer.
 
-
-
 Friend Function
 
 A friend function is not a member of a class but is allowed to access its private and
@@ -725,8 +655,6 @@ A friend function is not a member of a class but is allowed to access its privat
 protected members. It is declared inside the class with the friend keyword, is called like
 
 a normal function, and has no this pointer.
-
-
 
 Example: display() is declared as a friend of Student, so even though it is not a member
 
@@ -739,8 +667,6 @@ A friend class is a class whose member functions can all access the private and 
 members of another class. Friendship is granted, not taken: it is declared inside the class
 
 whose members are being shared. Friendship is not inherited and not mutual.
-
-
 
 Example: Teacher is declared as a friend of Student, so Teacher::display() can print a
 
@@ -755,8 +681,6 @@ Operator overloading lets programmers redefine the behaviour of existing operato
 a form of compile-time polymorphism. A few operators cannot be overloaded:
 
 ::, ., .*, ?: and sizeof.
-
-
 
 Example: The Complex class overloads +. The expression c1 + c2 calls c1.operator+(c2),
 
@@ -774,8 +698,6 @@ useful when the left operand is not an object of the class (for example 5 + c1) 
 
 both operands should be treated equally.
 
-
-
 Exception Handling (try, catch, throw)
 
 Exception handling is a mechanism for handling runtime errors so the program does not
@@ -785,8 +707,6 @@ terminate unexpectedly. It separates normal logic from error-handling code using
 keywords: try (code that may cause an exception), throw (raises an exception) and catch
 
 (handles it). catch(...) catches any type of exception.
-
-
 
 Example: If the entered age is less than 18, the program throws the age, and control
 
@@ -804,9 +724,9 @@ Class members are private by default; struct members are public by default.
 
 •
 
-•
-
 Encapsulation = data + functions in one unit, with data hiding.
+
+•
 
 Abstraction = show what, hide how.
 
@@ -818,19 +738,15 @@ Inheritance = reuse of a base class; 5 types: single, multiple, multilevel,
 
 hierarchical, hybrid.
 
-•
-
 Diamond problem is solved with virtual base classes.
+
+•
 
 Polymorphism: compile-time (overloading) and run-time (virtual functions +
 
 •
 
 overriding).
-
-
-
-•
 
 A class with a pure virtual function is abstract and cannot be instantiated.
 
@@ -842,4 +758,4 @@ Constructors cannot be virtual; base class destructors should be virtual.
 
 Static members belong to the class; friend functions can access private members.
 
-
+•
